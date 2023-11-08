@@ -46,8 +46,10 @@ Environments allow you to have multiple sets of Python packages installed at the
 
     ![prompt1.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/prompt1.png)
 
-    !!! info "Anaconda prompt"
-        Anaconda Prompt (miniconda3), for example, the default working directory can be your `C:\Users\<user_name>` 
+    <div class="info-box">
+    <p><strong>Anaconda Prompt</strong></p>
+    <p>Anaconda Prompt (miniconda3), for example, the default working directory can be your <code>C:\Users\<user_name></code></p>
+    </div>
 
     ![prompt2.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/prompt2.png)
 
