@@ -1,8 +1,9 @@
-# Setting Up Miniconda and Python Environment on Windows 10/11
+## Setting Up Miniconda and Python Environment on Windows 10/11
 
 To set up Miniconda and a Python environment on Windows 10/11, you can follow these steps:
 
 ## Install Miniconda
+
 1. Visit the Miniconda website: https://docs.conda.io/projects/miniconda/en/latest/
 
 2. Download the Miniconda3 Windows 64-bit installer for your Windows version.
