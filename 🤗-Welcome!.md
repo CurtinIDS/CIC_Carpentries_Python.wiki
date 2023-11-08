@@ -1,5 +1,3 @@
-# 🤗Welcome!
-
 Welcome to the **Curtin Institute for Data Science** Introduction to Data Analysis using Python workshop. This guide will help you get started with the installation and setup for your computer for this learning journey.
 
 ## 📝Table of Contents
