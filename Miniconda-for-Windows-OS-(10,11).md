@@ -6,7 +6,7 @@ To set up Miniconda and a Python environment on Windows 10/11, you can follow th
 
 2. Download the Miniconda3 Windows 64-bit installer for your Windows version.
 
-    ![package.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/master/pictures/package.png)
+    ![miniconda_web.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/miniconda_web.png)
 
 3. Run the Miniconda Installer executable that you downloaded, and follow the installation steps using the recommended settings:
 
