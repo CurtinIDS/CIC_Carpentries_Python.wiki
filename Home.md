@@ -4,7 +4,7 @@ Welcome to the **Curtin Institute for Data Science** Introduction to Data Analys
 
 ## 📝 Table of Contents
 
-- Windows 10/11 Miniconda and Conda Environment Setup
+- [Windows 10/11 Miniconda and Conda Environment Setup](https://github.com/CurtinIDS/CIC_Carpentries_Python/wiki/Miniconda-for-Windows-OS-(10,11))
 
 
 Feel free to explore the topics in the table of contents to begin your journey into the world of data analysis with Python!
