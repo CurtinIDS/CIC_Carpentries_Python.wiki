@@ -46,10 +46,7 @@ Environments allow you to have multiple sets of Python packages installed at the
 
     ![prompt1.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/prompt1.png)
 
-    <div class="info-box">
-    <p><strong>Anaconda Prompt</strong></p>
-    <p>Anaconda Prompt (miniconda3), for example, the default working directory can be your <code>C:\Users\<user_name></code></p>
-    </div>
+    > Anaconda Prompt (miniconda3), for example, the default working directory can be your C:\Users\<user_name>
 
     ![prompt2.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/prompt2.png)
 
@@ -62,8 +59,7 @@ Environments allow you to have multiple sets of Python packages installed at the
 
     ![prompt3.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/prompt3.png)
 
-    !!! info "Conda environment" 
-        You can create a conda environment for this workshop using the supplied `environment.yml` file which specifies the Python version and required packages.
+    > You can create a conda environment for this workshop using the supplied `environment.yml` file which specifies the Python version and required packages.
 
 3. To install the environment on any platform, type:
 
@@ -73,11 +69,9 @@ Environments allow you to have multiple sets of Python packages installed at the
     ```
     ![prompt4.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/prompt4.png)
 
-    !!! warning "Conda environment"
-        This step may take a longer time to download files and finish the package installation.
+    > This step may take a longer time to download files and finish the package installation.
 
-    !!! info "Conda channel"
-        In the context of Conda, a "channel" refers to a repository or collection of packages and libraries that can be used to install software packages into your Conda environments. Setting `channel_priority` to strict in your Conda configuration can help ensure that Conda resolves dependencies in a way that prioritises the channels specified in your environment file. Remember to run this command before creating your Conda environment if you want to enforce strict channel priority. More information is available [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-channels.html).
+    > In the context of Conda, a "channel" refers to a repository or collection of packages and libraries that can be used to install software packages into your Conda environments. Setting `channel_priority` to strict in your Conda configuration can help ensure that Conda resolves dependencies in a way that prioritises the channels specified in your environment file. Remember to run this command before creating your Conda environment if you want to enforce strict channel priority. More information is available [here](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-channels.html).
 
     ![prompt5.png](https://github.com/CurtinIDS/CIC_Carpentries_Python/blob/solutions/pictures/prompt5.png)
 
